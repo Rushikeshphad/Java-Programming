@@ -6,4 +6,3 @@ Class Hello
   }
 }
 
-.
